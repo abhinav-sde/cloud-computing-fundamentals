@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#06080e" />
+  <meta name="description" content="This series asks the same cloud questions of every service model, from VMs to serverless." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Outfit:wght@500;600;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/site.css" />
+  <title>Cloud Fundamentals</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-link" href="./index.html">
+        <span class="brand-logo-icon" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-title">Cloud Fundamentals</span>
+          <span class="brand-tagline">Compute · Storage · IAM</span>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="./tracks/advanced-theory/index.html" title="Advanced Theory">T1</a></li><li><a class="nav-link" href="./tracks/basic-concepts/index.html" title="Basic Concepts">T2</a></li><li><a class="nav-link" href="./tracks/comparison/index.html" title="Comparison">T3</a></li><li><a class="nav-link" href="./tracks/core-concepts/index.html" title="Core Concepts">T4</a></li><li><a class="nav-link" href="./tracks/overview/index.html" title="Overview">T5</a></li>
+          <li><a class="nav-link" href="./guide.html">Guide</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="search-trigger-btn" type="button" data-open-search aria-label="Search notes">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="search-label">Search</span>
+          <kbd class="search-kbd">Ctrl K</kbd>
+        </button>
+        <button id="mobile-nav-toggle" class="mobile-nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div id="mobile-nav-backdrop" class="mobile-nav-backdrop" hidden></div>
+  <nav id="mobile-nav-panel" class="mobile-nav-panel" hidden>
+    <div class="mobile-nav-header">
+      <span>Navigate</span>
+      <button id="mobile-nav-close" class="mobile-nav-close" type="button" aria-label="Close menu">✕</button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a class="mobile-nav-link" href="./index.html">Home</a></li>
+      <li><a class="mobile-nav-link" href="./tracks/advanced-theory/index.html">Advanced Theory</a></li><li><a class="mobile-nav-link" href="./tracks/basic-concepts/index.html">Basic Concepts</a></li><li><a class="mobile-nav-link" href="./tracks/comparison/index.html">Comparison</a></li><li><a class="mobile-nav-link" href="./tracks/core-concepts/index.html">Core Concepts</a></li><li><a class="mobile-nav-link" href="./tracks/overview/index.html">Overview</a></li>
+      <li><a class="mobile-nav-link" href="./guide.html">Guide</a></li>
+    </ul>
+  </nav>
+  <main class="wrap">
+    
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="hero-badge"><span class="pulse-dot"></span> Notes first, then every interview question</p>
+        <h1 class="hero-brand">Cloud Fundamentals</h1>
+        <p class="dek">This series asks the <strong>same</strong> cloud questions of every service model, from VMs to serverless.</p>
+        <p class="actions">
+          <a class="button" href="./notes/basic-concepts-bare-metal/index.html">Start with the first track</a>
+          <a class="button quiet" href="#tracks">Browse the tracks</a>
+          <a class="button quiet" href="./guide.html">How to read</a>
+        </p>
+      </div>
+    </section>
+    <div class="stat-ticker">
+      <div class="stat-item"><div class="stat-value">5</div><div class="stat-label">Tracks</div></div>
+      <div class="stat-item"><div class="stat-value">31</div><div class="stat-label">Notes</div></div>
+      <div class="stat-item"><div class="stat-value">31</div><div class="stat-label">Guides</div></div>
+      <div class="stat-item"><div class="stat-value">Ctrl K</div><div class="stat-label">Search</div></div>
+    </div>
+    <section class="home-section">
+      <div class="section-header-row"><div><h2 class="section-heading">Note doorways</h2><p class="section-dek">Jump straight into a page people open first.</p></div></div>
+      <div class="milestone-rail"><a class="milestone-pill" href="./notes/advanced-theory-cloud-business-model/index.html">The Cloud Business Model</a><a class="milestone-pill" href="./notes/advanced-theory-hypervisor-vs-containers-deep-dive/index.html">Deep Dive: Hypervisor vs Containers</a><a class="milestone-pill" href="./notes/basic-concepts-bare-metal/index.html">Bare metal</a><a class="milestone-pill" href="./notes/basic-concepts-cloud-security-fundamentals/index.html">Cloud Security Fundamentals</a><a class="milestone-pill" href="./notes/basic-concepts-cloud-service-models/index.html">Cloud Service Models (IaaS, PaaS, SaaS)</a><a class="milestone-pill" href="./notes/basic-concepts-containers/index.html">Containers &amp; Isolation</a><a class="milestone-pill" href="./notes/basic-concepts-deployment-models/index.html">Cloud Deployment Models</a><a class="milestone-pill" href="./notes/basic-concepts-docker/index.html">Docker</a><a class="milestone-pill" href="./notes/basic-concepts-global-infrastructure/index.html">Global Infrastructure</a><a class="milestone-pill" href="./notes/basic-concepts-hardware/index.html">Hardware &amp; Bare Metal</a></div>
+    </section>
+    <section class="home-section" id="tracks">
+      <div class="section-center"><h2 class="section-heading">Study tracks</h2><p class="section-dek">One panel per track. Open the notes, then practice the questions.</p></div>
+      <div class="season-grid">
+    <a class="season-card" href="./tracks/advanced-theory/index.html">
+      <div class="season-card-header">
+        <span class="season-number">Track 1</span>
+        <span class="season-count">2 notes</span>
+      </div>
+      <h3 class="season-card-title">Advanced Theory</h3>
+      <p class="season-card-dek">The Cloud Business Model</p>
+      <span class="season-card-cta">Open track →</span>
+    </a>
+    <a class="season-card" href="./tracks/basic-concepts/index.html">
+      <div class="season-card-header">
+        <span class="season-number">Track 2</span>
+        <span class="season-count">15 notes</span>
+      </div>
+      <h3 class="season-card-title">Basic Concepts</h3>
+      <p class="season-card-dek">Bare metal</p>
+      <span class="season-card-cta">Open track →</span>
+    </a>
+    <a class="season-card" href="./tracks/comparison/index.html">
+      <div class="season-card-header">
+        <span class="season-number">Track 3</span>
+        <span class="season-count">2 notes</span>
+      </div>
+      <h3 class="season-card-title">Comparison</h3>
+      <p class="season-card-dek">AWS vs Azure Mapping</p>
+      <span class="season-card-cta">Open track →</span>
+    </a>
+    <a class="season-card" href="./tracks/core-concepts/index.html">
+      <div class="season-card-header">
+        <span class="season-number">Track 4</span>
+        <span class="season-count">11 notes</span>
+      </div>
+      <h3 class="season-card-title">Core Concepts</h3>
+      <p class="season-card-dek">Compute: EC2 vs Azure VM</p>
+      <span class="season-card-cta">Open track →</span>
+    </a>
+    <a class="season-card" href="./tracks/overview/index.html">
+      <div class="season-card-header">
+        <span class="season-number">Track 5</span>
+        <span class="season-count">1 notes</span>
+      </div>
+      <h3 class="season-card-title">Overview</h3>
+      <p class="season-card-dek">Cloud Computing Fundamentals</p>
+      <span class="season-card-cta">Open track →</span>
+    </a></div>
+    </section>
+    <section class="home-section">
+      <div class="method-panel">
+        <div class="section-center"><h2 class="section-heading">How a study page works</h2><p class="section-dek">Same reading order. Short answers. Then the deeper note.</p></div>
+        <div class="ladder-grid">
+          <article class="ladder-card"><p class="ladder-level">Ask</p><h3>Name the idea</h3><p>Start with the definition an interviewer expects in one or two sentences.</p></article>
+          <article class="ladder-card"><p class="ladder-level">Show</p><h3>Give the mechanism</h3><p>Then the moving parts: layers, queries, APIs, or algorithm steps.</p></article>
+          <article class="ladder-card"><p class="ladder-level">Compare</p><h3>State the tradeoff</h3><p>Say when this choice wins, and what it costs.</p></article>
+          <article class="ladder-card"><p class="ladder-level">Practice</p><h3>Answer aloud</h3><p>Close the note and explain it as if the interviewer is waiting.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap"><p>Cloud Fundamentals is a study series. Open a track, read the notes, then practice the questions aloud.</p></div>
+  </footer>
+  <div id="search-modal" class="search-modal-backdrop" aria-hidden="true">
+    <div class="search-modal-panel">
+      <div class="search-input-wrapper">
+        <input id="search-input" class="search-input" type="text" placeholder="Search notes, tracks, questions…" />
+        <kbd class="search-kbd" id="search-close-btn">ESC</kbd>
+      </div>
+      <div id="search-results" class="search-results-list"></div>
+    </div>
+  </div>
+  <script>window.SITE_SEARCH = [{"title":"The Cloud Business Model","track":"Advanced Theory","text":"# The Cloud Business Model A smart question often asked is: *\"How do AWS/Azure profit if they have to maintain all this hardware and not all servers are used?\"* ## 1. Massive Econo","url":"./notes/advanced-theory-cloud-business-model/index.html"},{"title":"Deep Dive: Hypervisor vs Containers","track":"Advanced Theory","text":"# Deep Dive: Hypervisor vs Containers Both virtualize resources, but they do so at different layers of the technology stack. ## 1. Layer of Virtualization - **Hypervisor**: Virtual","url":"./notes/advanced-theory-hypervisor-vs-containers-deep-dive/index.html"},{"title":"Bare metal","track":"Basic Concepts","text":"","url":"./notes/basic-concepts-bare-metal/index.html"},{"title":"Cloud Security Fundamentals","track":"Basic Concepts","text":"# Cloud Security Fundamentals In the cloud, security is not just a \"box\" (Firewall) you put around your server. It is a shared, continuous process. ## 1. The Shared Responsibility ","url":"./notes/basic-concepts-cloud-security-fundamentals/index.html"},{"title":"Cloud Service Models (IaaS, PaaS, SaaS)","track":"Basic Concepts","text":"# Cloud Service Models (IaaS, PaaS, SaaS) Cloud computing is categorized by how much of the \"Stack\" you manage vs. how much the provider manages. ## 1. IaaS (Infrastructure as a Se","url":"./notes/basic-concepts-cloud-service-models/index.html"},{"title":"Containers & Isolation","track":"Basic Concepts","text":"# Containers & Isolation Containers provide process-level isolation by sharing the host Operating System's kernel. ## 1. How Isolation Works (The \"Secret Sauce\") Unlike VMs that us","url":"./notes/basic-concepts-containers/index.html"},{"title":"Cloud Deployment Models","track":"Basic Concepts","text":"# Cloud Deployment Models Not all clouds are used the same way. The deployment model defines who owns the hardware and who can use it. ## 1. Public Cloud Owned and operated by a th","url":"./notes/basic-concepts-deployment-models/index.html"},{"title":"Docker","track":"Basic Concepts","text":"# Docker Docker is a tool that allows you to automate the deployment of applications inside lightweight, portable containers. ## 1. Why Docker? Before Docker, developers faced the ","url":"./notes/basic-concepts-docker/index.html"},{"title":"Global Infrastructure","track":"Basic Concepts","text":"# Global Infrastructure \"The Cloud\" is not a single location. It is an interconnected web of data centers worldwide. ## 1. Regions A Region is a geographic area (like `us-east-1` o","url":"./notes/basic-concepts-global-infrastructure/index.html"},{"title":"Hardware & Bare Metal","track":"Basic Concepts","text":"# Hardware & Bare Metal In the world of Cloud Computing, everything eventually runs on physical hardware. Understanding this layer is crucial for a deep technical perspective. ## 1","url":"./notes/basic-concepts-hardware/index.html"},{"title":"Hypervisor","track":"Basic Concepts","text":"# Hypervisor A hypervisor is the \"Building Manager\" of virtualization. It is software that allows multiple virtual machines (VMs) to run on a single physical server. ## 1. How It W","url":"./notes/basic-concepts-hypervisor/index.html"},{"title":"IIS (Internet Information Services)","track":"Basic Concepts","text":"# IIS (Internet Information Services) IIS is the cornerstone of .NET application hosting on Windows. ## 1. The Architecture of IIS - **W3SVC (World Wide Web Publishing Service)**: ","url":"./notes/basic-concepts-iis/index.html"},{"title":"Infrastructure as Code (IaC)","track":"Basic Concepts","text":"# Infrastructure as Code (IaC) IaC is the practice of managing and provisioning infrastructure through machine-readable definition files, rather than physical hardware configuratio","url":"./notes/basic-concepts-infrastructure-as-code-iac/index.html"},{"title":"Kubernetes (K8s)","track":"Basic Concepts","text":"# Kubernetes (K8s) Kubernetes is an open-source platform for automating the deployment, scaling, and management of containerized applications. ## 1. Why do we need Orchestration? R","url":"./notes/basic-concepts-kubernetes/index.html"},{"title":"Linux for .NET Developers","track":"Basic Concepts","text":"# Linux for .NET Developers Modern .NET development often involves Linux, especially when using Docker or Azure App Service for Linux. ## 1. The Linux File System Unlike Windows (`","url":"./notes/basic-concepts-linux/index.html"},{"title":"Monitoring & Observability","track":"Basic Concepts","text":"# Monitoring & Observability In distributed cloud environments, understanding why a system is failing requires more than just checking a log file. ## 1. The Three Pillars of Observ","url":"./notes/basic-concepts-monitoring-observability/index.html"},{"title":"Virtual Machines (VMs)","track":"Basic Concepts","text":"# Virtual Machines (VMs) A Virtual Machine is an emulated computer system that provides the functionality of a physical computer. ## 1. The Virtualized Environment When a VM boots,","url":"./notes/basic-concepts-virtual-machines/index.html"},{"title":"AWS vs Azure Mapping","track":"Comparison","text":"# AWS vs Azure Mapping This table provides a 1:1 service mapping between AWS and Azure for major cloud categories. | Category | AWS | Azure | Concept | | :--- | :--- | :--- | :--- ","url":"./notes/comparison-aws-vs-azure-mapping/index.html"},{"title":"On-Prem vs Cloud Computing","track":"Comparison","text":"# On-Prem vs Cloud Computing Moving from a server room to the cloud is not just about changing the location of the server; it's a fundamental change in how resources are consumed. ","url":"./notes/comparison-on-prem-vs-cloud/index.html"},{"title":"Compute: EC2 vs Azure VM","track":"Core Concepts","text":"# Compute: EC2 vs Azure VM Virtual Machines are the core compute block of the cloud. Here is how the two giants compare. ## 1. Service Mapping - **AWS**: Amazon EC2 (Elastic Comput","url":"./notes/core-concepts-compute-ec2-vs-azure-vm/index.html"},{"title":"Introduction to Compute","track":"Core Concepts","text":"# Introduction to Compute Compute is the processing power required to run code. It is the \"Brain\" of your cloud application. ## 1. What is Compute? At its simplest level, compute i","url":"./notes/core-concepts-compute-introduction-to-compute/index.html"},{"title":"Introduction to Databases","track":"Core Concepts","text":"# Introduction to Databases For a .NET developer, the database is the most precious resource. It is the \"Memory\" of your business. ## 1. The Past: The Burden of the DBA In the trad","url":"./notes/core-concepts-databases-introduction-to-databases/index.html"},{"title":"Databases: SQL, NoSQL and Analytics","track":"Core Concepts","text":"# Databases: SQL, NoSQL and Analytics The cloud offers managed database services where the provider handles backups, patching, and scaling. ## 1. Relational Performance & Resilienc","url":"./notes/core-concepts-databases-managed-databases/index.html"},{"title":"Messaging & Integration","track":"Core Concepts","text":"# Messaging & Integration In modern cloud architecture, services shouldn't talk directly to each other (tight coupling). Instead, they use a \"Message Broker.\" ## 1. Queues (One-to-","url":"./notes/core-concepts-messaging-sqs-and-sns/index.html"},{"title":"Introduction to Networking","track":"Core Concepts","text":"# Introduction to Networking Networking is the \"Glue\" that lets your Compute and Storage talk to each other and the outside world. ## 1. What is Networking? It is the path data tak","url":"./notes/core-concepts-networking-introduction-to-networking/index.html"},{"title":"Networking: VPC vs VNet","track":"Core Concepts","text":"# Networking: VPC vs VNet Cloud networking is \"Software Defined\". You can create an entire data center network by clicking buttons or writing code. ## 1. Service Mapping - **AWS**:","url":"./notes/core-concepts-networking-vpc-and-vnet/index.html"},{"title":"Security & Identity","track":"Core Concepts","text":"# Security & Identity Security in the cloud is a \"Shared Responsibility\". The provider secures the data center; you secure your data and access. ## 1. Identity & Access Management ","url":"./notes/core-concepts-security-identity-and-iam/index.html"},{"title":"Serverless: Functions & APIs","track":"Core Concepts","text":"# Serverless: Functions & APIs Serverless means you don't manage any servers. You just write code, and the cloud provider runs it when an event occurs. ## 1. Functions-as-a-Service","url":"./notes/core-concepts-serverless-functions-and-api/index.html"},{"title":"Introduction to Storage","track":"Core Concepts","text":"# Introduction to Storage In the old world, storage was about \"The Disk.\" In the cloud world, storage is about \"The Data.\" ## 1. What is Storage? Storage is the persistent layer wh","url":"./notes/core-concepts-storage-introduction-to-storage/index.html"},{"title":"Storage: S3 vs Blob Storage","track":"Core Concepts","text":"# Storage: S3 vs Blob Storage Object Storage is used for storing unstructured data like images, backups, and media files. ## 1. Service Mapping - **AWS**: Amazon S3 (Simple Storage","url":"./notes/core-concepts-storage-object-storage/index.html"},{"title":"Cloud Computing Fundamentals","track":"Overview","text":"# Cloud Computing Fundamentals Welcome to the Cloud Computing Fundamentals repository. This guide covers service models, compute, storage, networking, identity, containers, and AWS","url":"./notes/readme/index.html"}];</script>
+  <script src="./assets/site.js"></script>
+</body>
+</html>
